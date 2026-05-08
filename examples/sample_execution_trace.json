@@ -1,0 +1,9 @@
+{
+  "job_id": "sample-job",
+  "events": [
+    {"event_type": "routing_decision", "agent_id": "orchestrator", "payload": {"agents": ["decomposition", "retrieval", "critique", "synthesis"]}},
+    {"event_type": "tool_completed", "agent_id": "retrieval", "payload": {"tool_name": "web_search_stub", "status": "success"}},
+    {"event_type": "job_completed", "agent_id": "synthesis", "payload": {"final_answer": "Sample final answer with provenance."}}
+  ]
+}
+

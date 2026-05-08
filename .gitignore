@@ -1,0 +1,58 @@
+# Ignore compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ignore virtual environment
+venv/
+env/
+ENV/
+.venv
+
+# Ignore IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore environment files
+.env
+.env.local
+.env.*.local
+
+# Ignore logs
+*.log
+logs/
+
+# Ignore database
+*.db
+*.sqlite
+*.sqlite3
+
+# Ignore Docker
+docker-compose.override.yml
+.docker/
+
+# Ignore coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Ignore distribution
+dist/
+build/
+*.egg-info/
+
+# Ignore OS
+.DS_Store
+Thumbs.db
+
+# Ignore local config
+local_config.py
+
+# Ignore temporary files
+*.tmp
+*.bak
+.tmp/

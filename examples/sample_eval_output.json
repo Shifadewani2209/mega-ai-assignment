@@ -1,0 +1,12 @@
+{
+  "summary": {"case_count": 15, "failed_count": 0, "reproducible": true},
+  "score_dimensions": [
+    "correctness",
+    "citation_accuracy",
+    "contradiction_resolution_quality",
+    "tool_efficiency",
+    "context_budget_compliance",
+    "critique_agreement_quality"
+  ]
+}
+
